@@ -1,0 +1,34 @@
+Role,Name,TermStart,TermEnd,TermLengthYears,Party,AgeAtStart,Gender,NumberOfTerm,EntryMethod,EconomicContext,MajorContext,GovernmentType,ReasonForExit
+President,Douglas Hyde,1938,1945,7,Independent,78,Male,1,Election,Recovery,Post-Independence,NA,Retirement
+President,Seán T. O’Kelly,1945,1959,14,Fianna Fáil,63,Male,2,Election,Expansion,Post-War,NA,Retirement
+President,Éamon de Valera,1959,1973,14,Fianna Fáil,76,Male,1,Election,Expansion,Modernisation,NA,Retirement
+President,Erskine H. Childers,1973,1974,1,Fianna Fáil,67,Male,1,Election,Stagnation,Oil Crisis,NA,Death in office
+President,Cearbhall Ó Dálaigh,1974,1976,2,Independent,63,Male,1,Election,Stagnation,Political Crisis,NA,Resignation
+President,Patrick Hillery,1976,1990,14,Fianna Fáil,53,Male,2,Election,Recession,Northern Ireland tensions,NA,Retirement
+President,Mary Robinson,1990,1997,7,Labour,46,Female,1,Election,Recovery,Social Liberalisation,NA,Resignation
+President,Mary McAleese,1997,2011,14,Fianna Fáil,46,Female,2,Election,Boom,Peace Process,NA,Term limit
+President,Michael D. Higgins,2011,2025,14,Labour,70,Male,2,Election,Recovery,Brexit era,NA,Incumbent
+Taoiseach,W. T. Cosgrave,1922,1932,10,Cumann na nGaedheal,42,Male,1,Election,Stagnation,Civil War aftermath,Majority,Election loss
+Taoiseach,Éamon de Valera,1932,1948,16,Fianna Fáil,49,Male,1,Election,Depression,Economic War,Majority,Election loss
+Taoiseach,John A. Costello,1948,1951,3,Fine Gael,57,Male,1,Coalition,Recovery,Republic declared,Coalition,Election loss
+Taoiseach,Éamon de Valera,1951,1954,3,Fianna Fáil,68,Male,2,Election,Stagnation,Post-war adjustment,Minority,Election loss
+Taoiseach,John A. Costello,1954,1957,3,Fine Gael,63,Male,2,Coalition,Stagnation,Emigration surge,Coalition,Election loss
+Taoiseach,Éamon de Valera,1957,1959,2,Fianna Fáil,75,Male,3,Election,Recovery,Transition era,Majority,Retirement
+Taoiseach,Seán Lemass,1959,1966,7,Fianna Fáil,60,Male,1,Party succession,Expansion,Economic modernisation,Majority,Retirement
+Taoiseach,Jack Lynch,1966,1973,7,Fianna Fáil,49,Male,1,Election,Expansion,Early Troubles,Majority,Resignation
+Taoiseach,Liam Cosgrave,1973,1977,4,Fine Gael,53,Male,1,Coalition,Stagnation,Oil Crisis,Coalition,Election loss
+Taoiseach,Jack Lynch,1977,1979,2,Fianna Fáil,60,Male,2,Election,Stagnation,Economic decline,Majority,Resignation
+Taoiseach,Charles J. Haughey,1979,1981,2,Fianna Fáil,54,Male,1,Party succession,Recession,Fiscal crisis,Minority,Election loss
+Taoiseach,Garret FitzGerald,1981,1982,1,Fine Gael,55,Male,1,Coalition,Recession,Constitutional reform,Coalition,Election loss
+Taoiseach,Charles J. Haughey,1982,1982,1,Fianna Fáil,57,Male,2,Election,Recession,Political instability,Minority,Election loss
+Taoiseach,Garret FitzGerald,1982,1987,5,Fine Gael,56,Male,2,Coalition,Recovery,Social reform,Coalition,Election loss
+Taoiseach,Charles J. Haughey,1987,1992,5,Fianna Fáil,61,Male,3,Election,Recovery,EU integration,Minority,Resignation
+Taoiseach,Albert Reynolds,1992,1994,2,Fianna Fáil,60,Male,1,Coalition,Recovery,Peace process,Coalition,Coalition collapse
+Taoiseach,John Bruton,1994,1997,3,Fine Gael,47,Male,1,Coalition,Expansion,Ceasefires,Coalition,Election loss
+Taoiseach,Bertie Ahern,1997,2008,11,Fianna Fáil,45,Male,1,Election,Boom,Celtic Tiger,Coalition,Resignation
+Taoiseach,Brian Cowen,2008,2011,3,Fianna Fáil,48,Male,1,Party succession,Recession,Financial crisis,Coalition,Election loss
+Taoiseach,Enda Kenny,2011,2017,6,Fine Gael,59,Male,1,Election,Recovery,Bailout recovery,Coalition,Resignation
+Taoiseach,Leo Varadkar,2017,2020,3,Fine Gael,38,Male,1,Coalition,Expansion,Brexit,Minority,Coalition change
+Taoiseach,Micheál Martin,2020,2022,2,Fianna Fáil,59,Male,1,Coalition,Recession,COVID-19,Coalition,Rotation agreement
+Taoiseach,Leo Varadkar,2022,2024,2,Fine Gael,43,Male,2,Coalition,Recovery,Post-pandemic,Coalition,Resignation
+Taoiseach,Simon Harris,2024,2025,1,Fine Gael,37,Male,1,Party succession,Recovery,Leadership transition,Coalition,Incumbent
